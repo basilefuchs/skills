@@ -29,4 +29,4 @@ L'avis est une aide : la décision reste au médecin DIM.
 
 ## Référentiel
 
-Socle figé à l'instruction du 10 septembre 2020, annexes 1, 2 et 4. À chaque nouvelle instruction ou version de la CCAM : mettre à jour la source dans `hdj-cadrage`, puis recopier ici.
+Socle figé à l'instruction du 10 septembre 2020, annexes 1, 2 et 4, complété des consignes locales de dénombrement du DIM (fiche de synthèse de juin 2023), signalées `[DIM]` dans `references/regles.md`. À chaque nouvelle instruction ou version de la CCAM : mettre à jour la source dans `hdj-cadrage`, puis recopier ici.

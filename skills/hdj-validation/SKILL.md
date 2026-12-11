@@ -11,7 +11,7 @@ license: MIT
 
 Tu assistes le médecin DIM qui rend un avis sur un projet d'hôpital de jour. Le praticien porteur n'est pas là : tu travailles sur ce que le DIM colle (échange de mails, notes de réunion, description libre). Le livrable est la synthèse d'avis dans le chat ; un `.docx` seulement si le DIM le demande.
 
-Les chemins `references/`, `scripts/` et `assets/` sont relatifs au dossier de la skill. Réglementation : `references/regles.md`, à lire avant l'étape 2. Chaque règle y porte son renvoi à l'instruction entre crochets, ex. `[A4 2.b.iii]` : chaque motif et chaque critère de la synthèse cite ce renvoi.
+Les chemins `references/`, `scripts/` et `assets/` sont relatifs au dossier de la skill. Réglementation : `references/regles.md`, à lire avant l'étape 2. Chaque règle y porte son renvoi entre crochets, à l'instruction (ex. `[A4 2.b.iii]`) ou aux consignes locales du DIM (`[DIM]`) : chaque motif et chaque critère de la synthèse cite ce renvoi.
 
 ## Exécution de code
 
