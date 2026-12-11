@@ -1,0 +1,10 @@
+code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
+KGQL001,Mesure de la clairance radio-isotopique plasmatique et urinaire,08.01.04.00,L,0,0,,
+KGQL002,Mesure radio-isotopique du métabolisme phosphocalcique,1.001.02.00,L,0,0,,
+KGQL003,Mesure radio-isotopique des compartiments biologiques,1.001.02.00,L,0,0,,
+KGQL004,Mesure de la clairance radio-isotopique plasmatique,08.01.04.00,L,0,0,,
+KGQP001,Mesure de la production respiratoire d'hydrogène [Breath test],07.01.08.02,P,0,0,,
+KGQP002,"Mesure de la sensibilité à l'insuline avec administration intraveineuse de glucose et d'insuline, avec mesure de la production hépatique de glucose",1.001.03.00,P,0,0,,
+KGQP003,Mesure de la sécrétion d'insuline avec administration intraveineuse de glucose,1.001.03.00,P,0,0,,
+KGQP005,"Mesure de la sensibilité à l'insuline avec administration intraveineuse de glucose et d'insuline, sans mesure de la production hépatique de glucose",1.001.03.00,P,0,0,,
+KGRL001,Test radio-isotopique d'absorption digestive de la vitamine B12,07.01.07.00,L,0,0,,

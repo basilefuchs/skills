@@ -1,0 +1,11 @@
+code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
+CEQP001,Électrocochléographie sans anesthésie générale,03.01.01.02,P,0,0,,
+CEQP002,Statokinésimétrie avec stabilométrie,03.01.01.06,P,0,0,,
+CEQP005,Analyse de la posture verticale statique et/ou dynamique sur plateforme de force [Posturographie],03.01.01.06,P,0,0,,
+CEQP006,Électrocochléographie sous anesthésie générale,03.01.01.02,P,1,1,,
+CEQP008,Enregistrement des potentiels évoqués vestibulaires d'origine sacculaire [potentiels évoqués otolithiques] [potentiels évoqués sacculocolliques] par électromyographie,01.01.09.02,P,0,0,,
+CERP001,Épreuve vestibulaire bicalorique calibrée avec électronystagmographie ou vidéonystagmographie,03.01.01.05,P,0,0,,
+CERP002,Séance de rééducation de la fonction vestibulaire labyrinthique,03.04.03.00,P,0,0,,
+CERP003,"Épreuve vestibulaire bicalorique calibrée, pendulaire ou rotatoire avec électronystagmographie ou vidéonystagmographie, et tests oculographiques",03.01.01.05,P,0,0,,
+CERP004,Épreuve vestibulaire pendulaire ou rotatoire avec électronystagmographie ou vidéonystagmographie,03.01.01.05,P,0,0,,
+CERP005,Épreuve vestibulaire bicalorique calibrée sans enregistrement [clinique],03.01.01.05,P,0,0,,

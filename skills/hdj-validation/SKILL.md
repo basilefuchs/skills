@@ -13,9 +13,12 @@ Tu assistes le médecin DIM qui rend un avis sur un projet d'hôpital de jour. L
 
 Les chemins `references/`, `scripts/` et `assets/` sont relatifs au dossier de la skill. Réglementation : `references/regles.md`, à lire avant l'étape 2. Chaque règle y porte son renvoi entre crochets, à l'instruction (ex. `[A4 2.b.iii]`) ou aux consignes locales du DIM (`[DIM]`) : chaque motif et chaque critère de la synthèse cite ce renvoi.
 
-## Exécution de code
+## Référentiel CCAM
 
-Les scripts sont en Python 3 (bibliothèque standard). Si l'environnement ne peut pas exécuter de code, continue sans eux : marque « non vérifié » les caractéristiques CCAM (classant, activité 4, SE, FFM) et ne propose pas de `.docx`.
+Le libellé, classant, activité 4, SE et FFM d'un acte se lisent dans `assets/ccam/`, un fichier par deux premières lettres du code (`PAQK007` dans `assets/ccam/PA.csv`), jamais de mémoire.
+
+- Avec exécution de code : `scripts/actes.py` (Python 3, bibliothèque standard) lit le référentiel et donne aussi le décompte CCAM.
+- Sans exécution de code : lis le fichier du code et recopie sa ligne ; applique toi-même le décompte de `references/regles.md`. Pas de `.docx`.
 
 ## Étapes
 
@@ -26,15 +29,16 @@ Si le DIM n'a rien collé, demande-lui l'échange de mails ou les notes. Sinon, 
 - pour chaque parcours, chaque intervention de la journée : nature, professionnel (profession et spécialité), présence auprès du patient, acte CCAM ou NGAP, individuelle ou collective, consultation d'ETP ou de pratique avancée (IPA), présente à toutes les venues ou à certaines ;
 - les éléments évoquant un GHS sans condition (séance CMD 28, soins palliatifs), `RH`, `SP`, `CP`, un cas particulier (SE, addictologie, douleur, guidage), et la structure d'accueil (HDJ individualisée ou autre unité).
 
-Lance :
-- `python3 scripts/actes.py <codes CCAM>` pour tous les codes, cités ou supposés ;
-- `python3 scripts/contextes.py <codes CIM-10>` si un polyhandicap est évoqué.
+Actes CCAM, dans cet ordre :
+1. Un acte technique décrit sans code (imagerie, endoscopie, EFR, ECG, ponction…) : trouve son code dans le référentiel, source `proposé`. Avec exécution de code : `python3 scripts/actes.py --chercher <mots du libellé>`. Sans : le fichier du préfixe le plus probable. Ne propose pas d'acte que le texte ne décrit pas : s'il semble manquer, pose la question à l'étape 3.
+2. Vérifie chaque code du parcours, fourni ou proposé : `python3 scripts/actes.py <codes>`, ou sa ligne dans `assets/ccam/`. Un code absent du référentiel ou dont le libellé ne correspond pas à l'acte décrit : remplace-le ou écarte-le, et signale-le dans les réserves.
+3. Si un autre code plausible a un statut différent (classant, SE, activité 4) qui change le niveau, cite-le dans les réserves.
 
-Un acte technique décrit sans code (radio, endoscopie, ECG, ponction…) : propose le code CCAM le plus probable, source `proposé`. Ne propose pas d'acte que le texte ne décrit pas : s'il semble manquer, pose la question à l'étape 3. Si `actes.py` renvoie le code proposé dans `inconnus` ou avec un libellé qui ne correspond pas à l'acte décrit, remplace-le ou écarte-le, et signale-le dans les réserves. Si un autre code plausible a un statut différent (classant, SE, activité 4) qui change le niveau, cite-le dans les réserves.
+Si un polyhandicap est évoqué : `python3 scripts/contextes.py <codes CIM-10>`, ou sans exécution de code `assets/contextes.csv`.
 
 Un médicament présenté comme relevant de la réserve hospitalière : aucun script ne le vérifie. Marque-le « RH à vérifier » et mets-le dans les réserves.
 
-Terminé quand chaque parcours a sa liste d'interventions, même incomplète.
+Terminé quand chaque parcours a sa liste d'interventions, même incomplète, et que chaque code fourni ou proposé a sa ligne lue dans le référentiel.
 
 ### 2. Analyse
 
@@ -80,7 +84,7 @@ Une ligne [A4 5].
 
 Les deux tableaux sont obligatoires pour chaque parcours :
 - interventions : seulement les interventions directes (consultations, soins paramédicaux, ETP, entretiens…), jamais un acte CCAM ;
-- actes CCAM : tous les actes fournis dans le texte, puis les actes proposés. `Source` vaut `fourni` ou `proposé`. `Classant` et `Activité 4` valent `oui` ou `non`, `SE` vaut le forfait (`SE1`…) ou `non`, d'après `actes.py`, ou `non vérifié` sans exécution de code. `Décomptable` vaut `oui` ou `non – <motif>` [réf.]. Sans aucun acte, une seule ligne : `Aucun acte CCAM`.
+- actes CCAM : tous les actes fournis dans le texte, puis les actes proposés. `Source` vaut `fourni` ou `proposé`. `Libellé`, `Classant`, `Activité 4` et `SE` recopient le référentiel : `oui` ou `non`, et pour `SE` le forfait (`SE1`…) ou `non`. `Décomptable` vaut `oui` ou `non – <motif>` [réf.]. Sans aucun acte, une seule ligne : `Aucun acte CCAM`.
 
 Une consultation et l'acte CCAM fait par le même médecin figurent chacun dans son tableau `[DIM]`.
 

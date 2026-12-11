@@ -1,0 +1,11 @@
+code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
+FFFA001,"Splénectomie totale, par laparotomie",05.03.01.02,A,1,1,,
+FFFA002,"Splénectomie partielle, par laparotomie",05.03.01.02,A,1,1,,
+FFFC001,"Splénectomie totale, par coelioscopie",05.03.01.02,C,1,1,,
+FFFC420,"Splénectomie partielle, par coelioscopie",05.03.01.02,C,1,1,,
+FFJA001,"Évacuation de collection de la rate, par laparotomie",05.03.01.01,A,1,1,,
+FFJC001,"Évacuation de collection de la rate, par coelioscopie",05.03.01.01,C,1,1,,
+FFQL001,"Scintigraphie de la rate, par injection de traceur radio-isotopique spécifique",05.01.04.00,L,0,0,,
+FFQX005,Examen anatomopathologique à visée carcinologique de pièce de splénectomie,05.01.08.03,X,0,0,,
+FFSA001,"Hémostase splénique avec conservation de la rate, par laparotomie",05.03.01.03,A,1,1,,
+FFSC272,"Hémostase splénique avec conservation de la rate, par coelioscopie",05.03.01.03,C,1,1,,
