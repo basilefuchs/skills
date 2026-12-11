@@ -1,6 +1,6 @@
 code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
-KZFA001,"Exérèse de tumeur endocrinienne intraabdominale ectopique, par laparotomie",1.002.06.00,A,1,1,,
-KZFC001,"Exérèse de tumeur endocrinienne intraabdominale ectopique, par coelioscopie",1.002.06.00,C,1,1,,
-KZQL002,"Scintigraphie aux analogues de la somatostatine avec tomoscintigraphie complémentaire, scintigraphie du corps entier complémentaire d'une image segmentaire et scintigraphie du corps entier à 72 heures",1.001.02.00,L,0,0,,
-KZQL003,Scintigraphie aux analogues de la somatostatine en 2 temps,1.001.02.00,L,0,0,,
-KZQL004,"Scintigraphie aux analogues de la somatostatine en 2 temps, avec scintigraphie du corps entier complémentaire d'une image segmentaire",1.001.02.00,L,0,0,,
+KZFA001,"Exérèse de tumeur endocrinienne intraabdominale ectopique, par laparotomie",10.02.06.00,A,1,1,,
+KZFC001,"Exérèse de tumeur endocrinienne intraabdominale ectopique, par coelioscopie",10.02.06.00,C,1,1,,
+KZQL002,"Scintigraphie aux analogues de la somatostatine avec tomoscintigraphie complémentaire, scintigraphie du corps entier complémentaire d'une image segmentaire et scintigraphie du corps entier à 72 heures",10.01.02.00,L,0,0,,
+KZQL003,Scintigraphie aux analogues de la somatostatine en 2 temps,10.01.02.00,L,0,0,,
+KZQL004,"Scintigraphie aux analogues de la somatostatine en 2 temps, avec scintigraphie du corps entier complémentaire d'une image segmentaire",10.01.02.00,L,0,0,,

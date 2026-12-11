@@ -35,7 +35,7 @@ DZQM006,Échographie-doppler transthoracique du coeur et des vaisseaux intrathor
 DZQM008,"Remnographie [IRM] fonctionnelle du coeur, avec épreuve pharmacologique de stress",04.01.06.00,M,0,0,,
 DZQN001,Remnographie [IRM] morphologique du coeur,04.01.06.00,N,0,0,,
 DZQN002,"Remnographie [IRM] fonctionnelle du coeur, sans épreuve pharmacologique de stress",04.01.06.00,N,0,0,,
-DZQX005,Examen anatomopathologique à visée carcinologique de pièce d'exérèse de tumeur du coeur,04.01.1.000,X,0,0,,
+DZQX005,Examen anatomopathologique à visée carcinologique de pièce d'exérèse de tumeur du coeur,04.01.10.00,X,0,0,,
 DZSA001,"Suppression d'une anastomose palliative pour cardiopathie congénitale, avec angioplastie d'agrandissement d'une branche de l'artère pulmonaire, par thoracotomie avec CEC",04.06.11.00,A,1,1,,
 DZSA002,"Hémostase secondaire à un acte sur le coeur et/ou les vaisseaux intrathoraciques, par thoracotomie",04.05.09.00,A,1,1,,
 DZSA900,"Suppression d'une anastomose palliative au cours d'une correction chirurgicale secondaire de cardiopathie congénitale, avec CEC",18.02.04.07,A,0,1,,

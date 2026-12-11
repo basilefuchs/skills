@@ -42,7 +42,7 @@ BAFA019,Exérèse d'un kyste de la queue du sourcil,16.03.15.00,A,1,1,,
 BAGA001,Ablation secondaire de corps étranger de la paupière,02.02.01.00,A,1,0,,SE2
 BAHA001,Biopsie unilatérale ou bilatérale de paupière,02.01.09.00,A,1,0,,
 BALA001,Insertion d'un dispositif intrapalpébral pour correction de lagophtalmie,02.02.09.00,A,1,1,,
-BALB001,Séance d'injection unilatérale ou bilatérale de toxine botulique au niveau des paupières,02.02.1.000,B,1,0,,SE5
+BALB001,Séance d'injection unilatérale ou bilatérale de toxine botulique au niveau des paupières,02.02.10.00,B,1,0,,SE5
 BAMA001,"Réparation de perte de substance de la paupière inférieure par lambeau frontal, avec autogreffe muqueuse ou chondromuqueuse",02.02.05.00,A,1,1,,
 BAMA002,Canthoplastie médiale avec rétablissement de la continuité des voies lacrymales,02.02.07.00,A,1,1,,
 BAMA003,"Plastie en Z de la paupière pour correction de l'épicanthus, sans autogreffe de peau",02.02.09.00,A,1,1,,
@@ -66,7 +66,7 @@ BANP001,Destruction de lésions multiples unilatérales ou bilatérales des paup
 BANP003,Destruction d'une lésion d'une paupière avec laser,02.02.02.00,P,1,0,,
 BANP004,Séance d'épilation ciliaire électrique unilatérale ou bilatérale,02.02.02.00,P,1,0,,
 BAPA001,Section du pédicule [Sevrage] d'un lambeau hétéropalpébral,02.02.05.00,A,1,1,,
-BAPA002,Incision unilatérale ou bilatérale de collection de paupière,02.02.1.000,A,0,0,"Orbite, Oeil",
+BAPA002,Incision unilatérale ou bilatérale de collection de paupière,02.02.10.00,A,0,0,"Orbite, Oeil",
 BAPA003,"Désinsertion musculaire sans autogreffe, pour correction de rétraction de la paupière inférieure",02.02.09.00,A,1,1,,
 BAPA004,Canthotomie latérale,02.02.07.00,A,1,1,,
 BAPA005,"Désinsertion musculaire avec autogreffe, pour correction de rétraction de la paupière inférieure",02.02.09.00,A,1,1,,
