@@ -1,5 +1,5 @@
 ---
-name: cadrage-hdj
+name: hdj-cadrage
 description: >
   Cadre avec un praticien un projet d'hôpital de jour MCO : éligibilité au GHS
   (gradation, instruction de septembre 2020), puis fiche de cadrage Word. Pour
