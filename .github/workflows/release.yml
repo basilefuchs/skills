@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ env.TAG }}
+          ref: refs/tags/${{ env.TAG }}
       - name: Construire un zip par skill
         run: |
           mkdir -p dist
@@ -31,7 +31,10 @@ jobs:
             name="${dir%/}"
             zip -q -r "../dist/$name.zip" "$name"
           done
-      - name: Créer la release si elle n'existe pas
-        run: gh release view "$TAG" > /dev/null 2>&1 || gh release create "$TAG" --verify-tag --generate-notes
-      - name: Joindre les zips
-        run: gh release upload "$TAG" dist/*.zip --clobber
+      - name: Joindre les zips à la release
+        run: |
+          if gh release view "$TAG" > /dev/null; then
+            gh release upload "$TAG" dist/*.zip --clobber
+          else
+            gh release create "$TAG" dist/*.zip --verify-tag --generate-notes
+          fi
