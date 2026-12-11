@@ -131,5 +131,9 @@ git tag v0.2.0
 git push origin v0.2.0
 ```
 
-Le workflow de release crée la release GitHub du tag, avec un zip par skill
-prêt à téléverser sur claude.ai.
+ou créer la release dans l'interface GitHub, avec un nouveau tag.
+
+Dans les deux cas, le workflow de release joint à la release un zip par skill,
+prêt à téléverser sur claude.ai ; il crée la release si elle n'existe pas.
+Pour joindre les zips à une release existante, lancer le workflow Release à
+la main (onglet Actions, « Run workflow ») avec son tag.
