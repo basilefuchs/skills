@@ -9,7 +9,7 @@ Skill qui prépare l'avis du médecin DIM sur un projet d'hôpital de jour (HDJ)
 - `scripts/actes.py` : caractéristiques CCAM d'une venue (classant, activité 4, FFM, SE), décompte CCAM, et recherche d'un acte par son libellé (`--chercher`).
 - `scripts/contextes.py` : codes CIM-10 du polyhandicap lourd.
 - `scripts/avis.py` : convertit la synthèse Markdown en `sorties/Avis_HJ_<projet>.docx`.
-- `assets/` : référentiel CCAM (`ccam/`, un fichier par deux premières lettres du code) et liste polyhandicap (`contextes.csv`).
+- `assets/` : référentiel CCAM (`ccam/`, un fichier par deux premières lettres du code, et `ccam/index.md` qui dit quel fichier ouvrir pour un organe) et liste polyhandicap (`contextes.csv`).
 
 `references/regles.md`, `scripts/actes.py`, `scripts/contextes.py`, `assets/ccam/` et `assets/contextes.csv` sont des copies de la skill [`hdj-cadrage`](https://github.com/basilefuchs/skills/tree/main/skills/hdj-cadrage), qui en est la source.
 
