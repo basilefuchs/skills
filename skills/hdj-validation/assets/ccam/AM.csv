@@ -1,0 +1,8 @@
+code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
+AMQP009,Évaluation diurne de la vigilance ou de l'endormissement par épreuves itératives,01.01.01.06,P,0,0,,
+AMQP010,"Polysomnographie de 4 à 8 heures, sans enregistrement vidéo",01.01.01.06,P,1,0,,
+AMQP011,"Polysomnographie de 4 à 8 heures, avec enregistrement vidéo",01.01.01.06,P,1,0,,
+AMQP012,"Polysomnographie de 8 à 12 heures, sans enregistrement vidéo",01.01.01.06,P,1,0,,
+AMQP013,"Polysomnographie de 8 à 12 heures, avec enregistrement vidéo",01.01.01.06,P,1,0,,
+AMQP014,"Polysomnographie de 12 à 24 heures, sans enregistrement vidéo",01.01.01.06,P,1,0,,
+AMQP015,"Polysomnographie de 12 à 24 heures, avec enregistrement vidéo",01.01.01.06,P,1,0,,

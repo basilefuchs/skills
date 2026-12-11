@@ -7,10 +7,10 @@ Skill qui instruit, avec le praticien porteur, un projet d'hôpital de jour (HDJ
 - `SKILL.md` : la démarche en sept étapes, de la saisie libre au récapitulatif.
 - `references/regles.md` : règles de gradation (ordre d'évaluation, décompte des interventions, `SP`, `CP`, `RH`, douleur, repli).
 - `references/fiche.md` : champs du JSON qui remplit la fiche.
-- `scripts/actes.py` : caractéristiques CCAM d'une venue (classant, activité 4, FFM, SE) et décompte CCAM.
+- `scripts/actes.py` : caractéristiques CCAM d'une venue (classant, activité 4, FFM, SE), décompte CCAM, et recherche d'un acte par son libellé (`--chercher`).
 - `scripts/contextes.py` : codes CIM-10 du polyhandicap lourd.
 - `scripts/fiche.py` : remplit `assets/fiche.dotx` et écrit `sorties/Cadrage_HJ_<projet>_<parcours>.docx`.
-- `assets/` : référentiel CCAM (`actes.csv`), liste polyhandicap (`contextes.csv`), gabarit Word (`fiche.dotx`).
+- `assets/` : référentiel CCAM (`ccam/`, un fichier par deux premières lettres du code, lisible sans exécution de code), liste polyhandicap (`contextes.csv`), gabarit Word (`fiche.dotx`).
 
 ## Prérequis
 
@@ -27,4 +27,4 @@ Le verdict, le DP, les DAS et la gradation proposés sont « à valider DIM » :
 
 ## Référentiel
 
-Socle figé à l'instruction du 10 septembre 2020, annexes 1, 2 et 4, complété des consignes locales de dénombrement du DIM (fiche de synthèse de juin 2023), signalées `[DIM]` dans `references/regles.md`. À chaque nouvelle instruction ou version de la CCAM : mettre à jour `references/regles.md` et `assets/actes.csv`.
+Socle figé à l'instruction du 10 septembre 2020, annexes 1, 2 et 4, complété des consignes locales de dénombrement du DIM (fiche de synthèse de juin 2023), signalées `[DIM]` dans `references/regles.md`. À chaque nouvelle instruction ou version de la CCAM : mettre à jour `references/regles.md` et `assets/ccam/`, puis recopier dans `hdj-validation`.

@@ -1,0 +1,10 @@
+code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
+FDFB001,"Prélèvement de cellules souches hématopoïétiques médullaires [Prélèvement de moelle osseuse], pour thérapie cellulaire",05.03.02.01,B,0,0,,
+FDHB001,"Ponction de moelle osseuse pour myélogramme dans un territoire, par voie transcutanée",05.01.06.02,B,0,0,,
+FDHB002,"Biopsie ostéomédullaire, par voie transcutanée",05.01.06.02,B,0,0,,SE2
+FDHB003,"Ponction de moelle osseuse pour myélogramme et analyses biologiques dans plusieurs territoires sous anesthésie générale, par voie transcutanée",05.01.06.02,B,0,1,,
+FDHB004,"Ponction de moelle osseuse pour myélogramme et analyses biologiques avec biopsie ostéomédullaire dans le même territoire, par voie transcutanée",05.01.06.02,B,0,0,,SE2
+FDHB005,"Ponction de moelle osseuse pour myélogramme dans plusieurs territoires sous anesthésie générale, par voie transcutanée",05.01.06.02,B,0,1,,
+FDHB006,"Ponction de moelle osseuse pour myélogramme et analyses biologiques dans un territoire, par voie transcutanée",05.01.06.02,B,0,0,,
+FDQL001,Scintigraphie de la moelle osseuse,05.01.04.00,L,0,0,,
+FDQX007,Examen histopathologique de biopsie de moelle osseuse avec coloration spéciale,05.01.08.01,X,0,0,,

@@ -1,0 +1,12 @@
+code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
+PDAB001,"Allongement progressif des tissus mous des membres par pose de fixateur externe, par voie transcutanée",15.03.06.00,B,0,1,,
+PDFA001,"Exérèse de lésion fasciale et/ou sousfasciale des tissus mous, sans dissection d'un gros tronc vasculaire ou nerveux",16.03.07.02,A,1,0,,SE2
+PDFA002,"Exérèse de lésion fasciale et/ou sousfasciale des tissus mous, avec dissection de gros tronc vasculaire et/ou nerveux",16.03.07.02,A,1,1,,
+PDFA003,"Exérèse de lésion fasciale et/ou sousfasciale des tissus mous de la racine d'un membre, du pli du coude ou du creux poplité",16.03.07.02,A,1,1,,
+PDHA001,"Biopsie des tissus mous sousfasciaux, par abord direct",15.01.06.00,A,1,0,,
+PDNB120,"Séance de destruction d'une ou plusieurs tumeurs desmoïdes par cryothérapie, par voie transcutanée avec guidage scanographique",15.03.06.00,B,0,1,,
+PDNB429,"Séance de destruction d'une ou plusieurs tumeurs desmoïdes par cryothérapie, par voie transcutanée avec guidage remnographique",15.03.06.00,B,0,1,,
+PDQB001,"Mesure directe de la pression tissulaire dans les loges musculaires des membres, par voie transcutanée",15.01.05.00,B,0,0,,
+PDQK001,"Quantification des différents composants des tissus mous, par scanographie",16.01.02.00,K,0,0,,
+PDQN001,"Quantification des différents composants des tissus mous, par remnographie",16.01.03.00,N,0,0,,
+PDQX005,Examen anatomopathologique à visée carcinologique de pièce d'exérèse de tumeur des tissus mous fasciaux et/ou sousfasciaux [aponévrotiques et/ou sousaponévrotiques],15.01.07.02,X,0,0,,

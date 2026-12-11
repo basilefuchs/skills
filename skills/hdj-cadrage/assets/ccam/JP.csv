@@ -1,0 +1,12 @@
+code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
+JPGD001,Extraction manuelle du placenta complet,18.02.09.00,D,0,0,,
+JPHB001,Choriocentèse ou placentocentèse,09.01.06.00,B,0,0,,
+JPHB002,Biopsie du trophoblaste,09.01.06.00,B,0,1,,
+JPHJ001,"Amniocentèse sur plusieurs sacs amniotiques, avec guidage échographique",09.01.06.00,J,0,0,,SE3
+JPHJ002,"Amniocentèse sur un sac amniotique unique, avec guidage échographique",09.01.06.00,J,0,0,,SE3
+JPJB001,"Évacuation de liquide amniotique pour hydramnios, par voie transcutanée",09.03.02.00,B,0,0,,
+JPLB001,"Amnio-infusion, par voie transcutanée",09.03.02.00,B,0,0,,
+JPNB837,"Coagulation au laser du placenta pour complication d'une grossesse monochoriale, par foetoscopie ",09.03.02.00,B,0,1,,
+JPQE001,Amnioscopie,09.01.05.00,E,0,0,,
+JPQX007,Examen anatomopathologique d'un placenta complet avec cordon et membranes,09.01.07.00,X,0,0,,
+JPQX019,Examen anatomopathologique de plusieurs placentas complets avec cordons et membranes,09.01.07.00,X,0,0,,

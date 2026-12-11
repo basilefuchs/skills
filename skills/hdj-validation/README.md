@@ -6,16 +6,16 @@ Skill qui prépare l'avis du médecin DIM sur un projet d'hôpital de jour (HDJ)
 
 - `SKILL.md` : la démarche, du texte collé à la synthèse.
 - `references/regles.md` : règles de gradation, avec le renvoi à l'instruction pour chacune.
-- `scripts/actes.py` : caractéristiques CCAM d'une venue (classant, activité 4, FFM, SE) et décompte CCAM.
+- `scripts/actes.py` : caractéristiques CCAM d'une venue (classant, activité 4, FFM, SE), décompte CCAM, et recherche d'un acte par son libellé (`--chercher`).
 - `scripts/contextes.py` : codes CIM-10 du polyhandicap lourd.
 - `scripts/avis.py` : convertit la synthèse Markdown en `sorties/Avis_HJ_<projet>.docx`.
-- `assets/` : référentiel CCAM (`actes.csv`) et liste polyhandicap (`contextes.csv`).
+- `assets/` : référentiel CCAM (`ccam/`, un fichier par deux premières lettres du code) et liste polyhandicap (`contextes.csv`).
 
-`references/regles.md`, `scripts/actes.py`, `scripts/contextes.py` et `assets/*.csv` sont des copies de la skill [`hdj-cadrage`](https://github.com/basilefuchs/skills/tree/main/skills/hdj-cadrage), qui en est la source.
+`references/regles.md`, `scripts/actes.py`, `scripts/contextes.py`, `assets/ccam/` et `assets/contextes.csv` sont des copies de la skill [`hdj-cadrage`](https://github.com/basilefuchs/skills/tree/main/skills/hdj-cadrage), qui en est la source.
 
 ## Prérequis
 
-Python 3, bibliothèque standard seule. Sur claude.ai, activer l'exécution de code ; sans elle, la synthèse est donnée avec les caractéristiques CCAM marquées « non vérifié », et sans `.docx`.
+Python 3, bibliothèque standard seule. Sur claude.ai, activer l'exécution de code ; sans elle, la skill lit les caractéristiques CCAM dans `assets/ccam/` et ne produit pas de `.docx`.
 
 ## Usage
 

@@ -1,0 +1,12 @@
+code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
+CCCA001,Ouverture avec laser et occlusion du conduit semicirculaire postérieur,03.04.01.00,A,1,1,,
+CCCA002,Ouverture sans laser et occlusion du conduit semicirculaire postérieur,03.04.01.00,A,1,1,,
+CCFA001,"Labyrinthectomie partielle ou totale, par abord direct",03.04.01.00,A,1,1,,
+CCNB001,"Destruction du labyrinthe par injection d'agent pharmacologique, par voie transtympanique",03.04.01.00,B,1,1,,
+CCPA001,"Décompression intralabyrinthique par abord des fenêtres, sans laser",03.04.01.00,A,1,1,,
+CCPA002,"Décompression intralabyrinthique par abord des fenêtres, avec laser",03.04.01.00,A,1,1,,
+CCPA003,Décompression ou dérivation du sac endolymphatique,03.04.01.00,A,1,1,,
+CCRA001,Électrostimulation de l'oreille interne avec décollement du lambeau tympanoméatal,03.01.01.03,A,1,0,,
+CCRD001,"Électrostimulation transtympanique de l'oreille interne sous anesthésie générale, avec enregistrement",03.01.01.03,D,1,1,,
+CCRD002,Électrostimulation transtympanique de l'oreille interne sans anesthésie générale,03.01.01.03,D,0,0,,
+CCSA001,Fermeture de fistule de périlymphe,03.04.01.00,A,1,1,,

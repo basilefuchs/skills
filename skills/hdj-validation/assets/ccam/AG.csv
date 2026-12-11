@@ -1,0 +1,8 @@
+code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
+AGLB001,"Injection péridurale [épidurale] d'agent pharmacologique à visée antalgique, avec évaluation diagnostique et pronostique",01.01.12.01,B,1,0,,SE3
+AGMA001,"Réparation de perte de substance durale de plus de 10 cm² par greffe ou substitut, au cours d'une intervention intracrânienne ou intrarachidienne",18.02.01.03,A,0,1,,
+AGMP001,Préparation à une irradiation externe du névraxe [irradiation craniospinale],17.04.01.05,P,1,0,,
+AGQC001,Endoscopie intradurale peropératoire,18.02.01.03,C,0,1,,
+AGQP004,"Surveillance peropératoire des potentiels évoqués moteurs, sensoriels ou somesthésiques, pendant plus de 4 heures",18.02.01.02,P,0,1,,
+AGQP005,"Surveillance peropératoire des potentiels évoqués moteurs, sensoriels ou somesthésiques pendant 2 à 4 heures",18.02.01.02,P,0,1,,
+AGQP006,"Surveillance peropératoire des potentiels évoqués moteurs, sensoriels ou somesthésiques, pendant moins de 2 heures",18.02.01.02,P,0,1,,

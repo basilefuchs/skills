@@ -1,0 +1,10 @@
+code,libelle,sous_paragraphe,technique,classant,activite_4,ffm,se
+LGCA001,"Ostéosynthèse de fracture du sacrum, par abord postérieur",12.02.01.03,A,1,1,,
+LGDA001,"Fixation sacrale ou sacro-iliaque par abord postérieur, au cours d'une arthrodèse lombale sur 6 vertèbres ou plus",18.02.12.00,A,0,1,,
+LGFA001,"Exérèse distale du sacrum [Sacrectomie respectant S1 et S2], par abord postérieur",12.02.01.16,A,1,1,,
+LGFA002,"Exérèse proximale du sacrum [Sacrectomie S1 et/ou S2], par abord antérieur ou par abord postérieur",12.02.01.16,A,1,1,,
+LGFA003,"Exérèse distale du sacrum [Sacrectomie respectant S1 et S2], par abord antérieur et par abord postérieur",12.02.01.16,A,1,1,,
+LGFA004,"Exérèse totale du sacrum [Sacrectomie totale], par abord antérieur et par abord postérieur",12.02.01.16,A,1,1,,
+LGFA005,Exérèse du coccyx,12.02.01.16,A,1,1,,
+LGFA006,"Exérèse proximale du sacrum [Sacrectomie S1 et/ou S2], par abord antérieur et par abord postérieur",12.02.01.16,A,1,1,,
+LGQK001,Radiographie du sacrum et/ou du coccyx,12.01.03.01,K,0,0,,
