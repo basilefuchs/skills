@@ -1,6 +1,6 @@
 # Remplir la fiche de cadrage
 
-Liste exhaustive des champs : `python scripts/fiche.py --champs`.
+Liste exhaustive des champs : `python3 scripts/fiche.py --champs`.
 
 Un fichier JSON par parcours. Clés absentes ou vides : la case reste vide (`fiche.py` les liste dans `champs_vides`). Un `\n` dans une valeur devient un retour à la ligne.
 

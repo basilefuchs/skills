@@ -1,4 +1,4 @@
-# cadrage-hdj
+# hdj-cadrage
 
 Skill qui instruit, avec le praticien porteur, un projet d'hôpital de jour (HDJ) MCO au CHU : description des parcours et de la venue type, verdict d'éligibilité au GHS selon la gradation des prises en charge sans nuitée (instruction DGOS/R1/DSS/1A/2020/52 du 10 septembre 2020), organisation, puis une fiche de cadrage Word par parcours.
 
@@ -18,7 +18,7 @@ Python 3, bibliothèque standard seule. Sur claude.ai, activer l'exécution de c
 
 ## Usage
 
-- Copiée comme skill dans Claude Code : `/cadrage-hdj`, depuis le répertoire où écrire `sorties/`.
+- Copiée comme skill dans Claude Code : `/hdj-cadrage`, depuis le répertoire où écrire `sorties/`.
 - Sur claude.ai : décrire son projet d'HDJ, la skill se déclenche sur sa description.
 
 Installation : voir le [README du dépôt](https://github.com/basilefuchs/skills).
@@ -27,4 +27,4 @@ Le verdict, le DP, les DAS et la gradation proposés sont « à valider DIM » :
 
 ## Référentiel
 
-Socle figé à l'instruction du 10 septembre 2020, annexes 2 et 4. À chaque nouvelle instruction ou version de la CCAM : mettre à jour `references/regles.md` et `assets/actes.csv`.
+Socle figé à l'instruction du 10 septembre 2020, annexes 1, 2 et 4, complété des consignes locales de dénombrement du DIM (fiche de synthèse de juin 2023), signalées `[DIM]` dans `references/regles.md`. À chaque nouvelle instruction ou version de la CCAM : mettre à jour `references/regles.md` et `assets/actes.csv`.

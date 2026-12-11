@@ -1,8 +1,8 @@
 """Remplit assets/fiche.dotx avec un JSON et écrit un .docx.
 
 Usage:
-  python scripts/fiche.py donnees.json [--sortie sorties]
-  python scripts/fiche.py --champs
+  python3 scripts/fiche.py donnees.json [--sortie sorties]
+  python3 scripts/fiche.py --champs
 """
 import json, re, sys, unicodedata, zipfile
 from pathlib import Path

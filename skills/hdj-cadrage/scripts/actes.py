@@ -1,12 +1,18 @@
 """Caractéristiques CCAM utiles à la gradation, et décompte CCAM d'une venue.
 
-Usage: python scripts/actes.py CODE [CODE ...]
+Usage: python3 scripts/actes.py CODE [CODE ...]
 """
 import csv, json, sys
 from pathlib import Path
 
 REFERENTIEL = Path(__file__).resolve().parent.parent / "assets" / "actes.csv"
 NON_DECOMPTABLES = {"DEQP003"}  # ECG 12 dérivations
+# Techniques au service du geste final : comptent avec lui, pas seules.
+AU_SERVICE_DU_GESTE = ("Guidage", "Imagerie pour acte de radiologie interventionnelle", "Supplément")
+
+
+def decomptable(a):
+    return a["code"] not in NON_DECOMPTABLES and not a["libelle"].startswith(AU_SERVICE_DU_GESTE)
 
 
 def charger():
@@ -32,15 +38,15 @@ def analyser(codes):
     actes = [fiche(ref[c]) for c in codes if c in ref]
     groupes = {}
     for a in actes:
-        if a["code"] not in NON_DECOMPTABLES:
+        if decomptable(a):
             groupes.setdefault((a["sous_paragraphe"], a["technique"]), []).append(a["code"])
     return {
         "actes": actes,
         "inconnus": [c for c in codes if c not in ref],
         "acte_classant": any(a["classant"] for a in actes),
         "decompte_ccam": len(groupes),
-        "groupes_meme_technique": [g for g in groupes.values()],
-        "exclus_du_decompte": [a["code"] for a in actes if a["code"] in NON_DECOMPTABLES],
+        "groupes_meme_technique": [g for g in groupes.values() if len(g) > 1],
+        "exclus_du_decompte": [a["code"] for a in actes if not decomptable(a)],
     }
 
 

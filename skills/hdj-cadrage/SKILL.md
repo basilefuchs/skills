@@ -1,5 +1,5 @@
 ---
-name: cadrage-hdj
+name: hdj-cadrage
 description: >
   Cadre avec un praticien un projet d'hôpital de jour MCO : éligibilité au GHS
   (gradation, instruction de septembre 2020), puis fiche de cadrage Word. Pour
@@ -41,8 +41,8 @@ Terminé quand chaque parcours a un nom.
 Pour chaque parcours, rounds jusqu'à connaître chaque intervention de la journée : nature, professionnel (profession et spécialité), présence auprès du patient, acte CCAM ou NGAP, individuelle ou collective, ETP labellisée ou non. Puis questionne `RH`, `SP` et `CP` selon `references/regles.md`, situation par situation.
 
 Lance :
-- `python scripts/actes.py <codes CCAM>` pour tous les codes de la venue ;
-- `python scripts/contextes.py <codes CIM-10>` si un handicap est évoqué.
+- `python3 scripts/actes.py <codes CCAM>` pour tous les codes de la venue ;
+- `python3 scripts/contextes.py <codes CIM-10>` si un handicap est évoqué.
 
 Terminé quand chaque intervention a ses cinq informations et que `RH`, `SP`, `CP` sont tranchés.
 
@@ -73,7 +73,7 @@ Terminé quand chaque ligne de la check-list a oui, non ou « ne sait pas ». En
 Pour chaque parcours : écris un JSON selon `references/fiche.md`, rédige la lettre de liaison pré-remplie dans le champ `lettre_liaison`, puis lance :
 
 ```
-python scripts/fiche.py <parcours>.json --sortie sorties
+python3 scripts/fiche.py <parcours>.json --sortie sorties
 ```
 
 Les champs partagés (projet, check-list, CMA, ressources) sont identiques dans chaque JSON.
