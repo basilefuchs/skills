@@ -23,7 +23,7 @@ ZCQA001,"Exploration de la cavité abdominale, par laparotomie [Laparotomie expl
 ZCQA002,"Exploration de la cavité abdominale par phrénotomie, au cours d'une intervention par thoracotomie",18.02.07.04,A,0,1,,
 ZCQC001,"Exploration de la cavité abdominale par coelioscopie, avec hystéroscopie",07.01.12.00,C,1,1,,
 ZCQC002,"Exploration de la cavité abdominale, par coelioscopie [Coelioscopie exploratrice]",07.01.12.00,C,1,1,,
-ZCQD001,"Examen clinique du petit bassin [pelvis] et du périnée féminins, sous anesthésie générale",08.01.1.000,D,0,1,,
+ZCQD001,"Examen clinique du petit bassin [pelvis] et du périnée féminins, sous anesthésie générale",08.01.10.00,D,0,1,,
 ZCQH001,"Scanographie de l'abdomen et du petit bassin [pelvis], avec injection intraveineuse de produit de contraste",07.01.05.00,H,0,0,,
 ZCQH002,"Scanographie de l'abdomen ou du petit bassin [pelvis], avec injection intraveineuse de produit de contraste",07.01.05.00,H,0,0,,
 ZCQJ001,Echographie-doppler transcutanée et échographie-doppler par voie rectale et/ou vaginale [par voie cavitaire] du petit bassin [pelvis] féminin,08.01.02.00,J,0,0,,

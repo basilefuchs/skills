@@ -53,8 +53,8 @@ HJPA001,"Mise à plat d'une fistule rectovaginale acquise, par périnéotomie",0
 HJQD001,"Examen du rectum sous anesthésie générale, par voie anale",07.01.14.00,D,0,1,,
 HJQE001,Rectosigmoïdoscopie,07.01.09.01,E,1,0,,SE1
 HJQE002,Rectoscopie au tube rigide,07.01.09.01,E,1,0,,
-HJQJ001,Échoendoscopie anorectale avec biopsie transanorectale guidée,07.01.1.000,J,1,1,,
-HJQJ002,Échoendoscopie anorectale sans biopsie,07.01.1.000,J,1,1,,
+HJQJ001,Échoendoscopie anorectale avec biopsie transanorectale guidée,07.01.10.00,J,1,1,,
+HJQJ002,Échoendoscopie anorectale sans biopsie,07.01.10.00,J,1,1,,
 HJQJ003,"Échographie du rectum et de l'anus, par voie rectale et/ou vaginale [par voie cavitaire]",07.01.03.00,J,0,0,,
 HJQX004,"Examen anatomopathologique à visée carcinologique de rectosigmoidectomie, ou d'exérèse partielle ou totale de rectum, emportant le mésorectum",07.01.13.03,X,0,0,,
 HJSA001,"Fermeture d'une fistule rectovaginale haute ou colovaginale acquise, par laparotomie",07.03.07.05,A,1,1,,

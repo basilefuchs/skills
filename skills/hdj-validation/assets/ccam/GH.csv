@@ -5,5 +5,5 @@ GHFA003,"Exérèse de tumeur du médiastin avec résection d'organe et/ou de str
 GHFA004,"Exérèse de tumeur du médiastin, par thoracotomie",06.03.12.00,A,1,1,,
 GHJA001,"Évacuation de collection du médiastin, par cervicotomie",06.03.12.00,A,1,1,,
 GHJA002,"Évacuation de collection du médiastin, par thoracotomie",06.03.12.00,A,1,1,,
-GHQA001,"Exploration du médiastin, par cervicotomie",06.01.1.000,A,1,1,,
-GHQC001,"Exploration du médiastin, par médiastinoscopie",06.01.1.000,C,1,1,,
+GHQA001,"Exploration du médiastin, par cervicotomie",06.01.10.00,A,1,1,,
+GHQC001,"Exploration du médiastin, par médiastinoscopie",06.01.10.00,C,1,1,,

@@ -29,7 +29,7 @@ ECMA001,"Reconstruction de l'artère et/ou de la veine subclavière avec résect
 ECNF001,"Fibrinolyse in situ suprasélective d'une artère ou d'un pontage artériel du membre supérieur, par voie artérielle transcutanée",04.03.09.03,F,1,1,,
 ECNF002,"Fibrinolyse in situ sélective ou hypersélective d'une artère ou d'un pontage artériel du membre supérieur, par voie artérielle transcutanée",04.03.09.03,F,1,1,,
 ECNH001,"Sclérose d'une tumeur ou d'une malformation vasculaire du membre supérieur, par injection transcutanée intralésionnelle d'agent pharmacologique avec guidage radiologique",04.03.09.07,H,0,0,,
-ECPA003,"Section-anastomose d'un vaisseau pour anomalie des arcs aortiques, par thoracotomie sans CEC",04.06.1.000,A,1,1,,
+ECPA003,"Section-anastomose d'un vaisseau pour anomalie des arcs aortiques, par thoracotomie sans CEC",04.06.10.00,A,1,1,,
 ECPF001,"Recanalisation d'une artère du membre supérieur avec pose d'endoprothèse couverte, par voie artérielle transcutanée",04.03.09.03,F,1,0,,
 ECPF002,"Recanalisation d'une artère du membre supérieur avec pose d'endoprothèse, par voie artérielle transcutanée",04.03.09.03,F,1,0,,
 ECPF003,"Recanalisation d'une artère du membre supérieur sans pose d'endoprothèse, par voie artérielle transcutanée",04.03.09.03,F,1,0,,

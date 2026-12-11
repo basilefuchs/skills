@@ -58,7 +58,7 @@ GDQE002,"Laryngoscopie indirecte au laryngoscope rigide, avec examen stroboscopi
 GDQE003,Laryngoscopie indirecte au laryngoscope rigide,06.01.08.03,E,1,0,,
 GDQE004,Fibroscopie du larynx et de la trachée,06.01.08.03,E,1,0,,
 GDQE005,Laryngoscopie directe [Laryngoscopie en suspension],06.01.08.03,E,1,1,,
-GDQE007,"Exploration de pli vocal [corde vocale], par laryngoscopie directe [Cordotomie exploratrice endoscopique]",06.01.1.000,E,1,1,,
+GDQE007,"Exploration de pli vocal [corde vocale], par laryngoscopie directe [Cordotomie exploratrice endoscopique]",06.01.10.00,E,1,1,,
 GDQX004,Examen anatomopathologique à visée carcinologique de pièce de cordectomie laryngée,06.01.11.03,X,0,0,,
 GDQX005,Examen anatomopathologique à visée carcinologique de pièce de laryngectomie partielle verticale ou de laryngectomie totale,06.01.11.03,X,0,0,,
 GDQX008,Examen anatomopathologique à visée carcinologique de pièce de laryngectomie partielle et/ou de pharyngectomie partielle,06.01.11.03,X,0,0,,

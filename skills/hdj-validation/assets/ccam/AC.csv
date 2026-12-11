@@ -33,7 +33,7 @@ ACHB001,"Biopsie de lésion intracrânienne, par voie transcrânienne stéréota
 ACHH001,"Ponction ou cytoponction de lésion intracrânienne, par voie transcutanée avec guidage scanographique",01.01.11.02,H,1,0,,
 ACHJ001,"Ponction ou cytoponction de lésion intracrânienne, par voie transcutanée avec guidage remnographique [IRM]",01.01.11.02,J,1,0,,
 ACPA001,"Libération d'un conflit vasculonerveux intracrânien, par craniotomie",01.05.01.07,A,1,1,,
-ACQC001,"Exploration intracrânienne, par vidéochirurgie",01.01.1.000,C,1,1,,
+ACQC001,"Exploration intracrânienne, par vidéochirurgie",01.01.10.00,C,1,1,,
 ACQH001,"Scanographie du crâne et de son contenu, avec injection intrathécale de produit de contraste [Cysternoscanner]",01.01.05.00,H,0,0,,
 ACQH002,"Scanographie du crâne, de son contenu et du thorax, avec injection intraveineuse de produit de contraste",01.01.05.00,H,0,0,,
 ACQH003,"Scanographie du crâne et de son contenu, avec injection intraveineuse de produit de contraste",01.01.05.00,H,0,0,,
