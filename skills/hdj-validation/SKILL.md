@@ -18,7 +18,7 @@ Les chemins `references/`, `scripts/` et `assets/` sont relatifs au dossier de l
 Le libellé, classant, activité 4, SE et FFM d'un acte se lisent dans `assets/ccam/`, un fichier par deux premières lettres du code (`PAQK007` dans `assets/ccam/PA.csv`), jamais de mémoire.
 
 - Avec exécution de code : `scripts/actes.py` (Python 3, bibliothèque standard) lit le référentiel et donne aussi le décompte CCAM.
-- Sans exécution de code : lis le fichier du code et recopie sa ligne ; applique toi-même le décompte de `references/regles.md`. Pas de `.docx`.
+- Sans exécution de code : lis d'abord `assets/ccam/index.md`, qui dit quel fichier ouvrir pour un code ou pour un acte décrit en clair. Recopie la ligne de l'acte ; applique toi-même le décompte de `references/regles.md`. Pas de `.docx`.
 
 ## Étapes
 
@@ -30,7 +30,7 @@ Si le DIM n'a rien collé, demande-lui l'échange de mails ou les notes. Sinon, 
 - les éléments évoquant un GHS sans condition (séance CMD 28, soins palliatifs), `RH`, `SP`, `CP`, un cas particulier (SE, addictologie, douleur, guidage), et la structure d'accueil (HDJ individualisée ou autre unité).
 
 Actes CCAM, dans cet ordre :
-1. Un acte technique décrit sans code (imagerie, endoscopie, EFR, ECG, ponction…) : trouve son code dans le référentiel, source `proposé`. Avec exécution de code : `python3 scripts/actes.py --chercher <mots du libellé>`. Sans : le fichier du préfixe le plus probable. Ne propose pas d'acte que le texte ne décrit pas : s'il semble manquer, pose la question à l'étape 3.
+1. Un acte technique décrit sans code (imagerie, endoscopie, EFR, ECG, ponction…) : trouve son code dans le référentiel, source `proposé`. Avec exécution de code : `python3 scripts/actes.py --chercher <mots du libellé>`. Sans : `assets/ccam/index.md` donne le fichier à ouvrir selon l'organe ou la région de l'acte. Ne propose pas d'acte que le texte ne décrit pas : s'il semble manquer, pose la question à l'étape 3.
 2. Vérifie chaque code du parcours, fourni ou proposé : `python3 scripts/actes.py <codes>`, ou sa ligne dans `assets/ccam/`. Un code absent du référentiel ou dont le libellé ne correspond pas à l'acte décrit : remplace-le ou écarte-le, et signale-le dans les réserves.
 3. Si un autre code plausible a un statut différent (classant, SE, activité 4) qui change le niveau, cite-le dans les réserves.
 

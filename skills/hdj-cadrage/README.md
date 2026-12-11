@@ -10,7 +10,7 @@ Skill qui instruit, avec le praticien porteur, un projet d'hôpital de jour (HDJ
 - `scripts/actes.py` : caractéristiques CCAM d'une venue (classant, activité 4, FFM, SE), décompte CCAM, et recherche d'un acte par son libellé (`--chercher`).
 - `scripts/contextes.py` : codes CIM-10 du polyhandicap lourd.
 - `scripts/fiche.py` : remplit `assets/fiche.dotx` et écrit `sorties/Cadrage_HJ_<projet>_<parcours>.docx`.
-- `assets/` : référentiel CCAM (`ccam/`, un fichier par deux premières lettres du code, lisible sans exécution de code), liste polyhandicap (`contextes.csv`), gabarit Word (`fiche.dotx`).
+- `assets/` : référentiel CCAM (`ccam/`, un fichier par deux premières lettres du code, et `ccam/index.md` qui dit quel fichier ouvrir pour un organe, lisibles sans exécution de code), liste polyhandicap (`contextes.csv`), gabarit Word (`fiche.dotx`).
 
 ## Prérequis
 
