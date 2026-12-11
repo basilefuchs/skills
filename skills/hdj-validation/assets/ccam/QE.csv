@@ -87,7 +87,7 @@ QEQK003,Radiographie de contrôle de pièce opératoire d'exérèse mammaire,16.
 QEQK004,Mammographie de dépistage,16.02.02.00,K,0,0,,
 QEQK005,Mammographie unilatérale,16.02.02.00,K,0,0,,
 QEQK006,"Scanographie du sein, sans injection intraveineuse de produit de contraste",16.02.03.00,K,0,0,,
-QEQM001,Échographie unilatérale ou bilatérale du sei,16.02.01.00,M,0,0,,
+QEQM001,Échographie unilatérale ou bilatérale du sein,16.02.01.00,M,0,0,,
 QEQN001,"Remnographie [IRM] du sein, sans injection intraveineuse de produit de contraste",16.02.04.00,N,0,0,,
 QEQX004,Examen anatomopathologique à visée carcinologique d'une pièce de mastectomie partielle ou totale avec lésion unifocale,16.02.06.02,X,0,0,,
 QEQX005,Examen anatomopathologique à visée carcinologique de plusieurs pièces de mastectomie partielle et/ou totale avec lésion unifocale sur chaque pièce d'exérèse,16.02.06.02,X,0,0,,
