@@ -1,6 +1,6 @@
 """Caractéristiques CCAM utiles à la gradation, et décompte CCAM d'une venue.
 
-Usage: python scripts/actes.py CODE [CODE ...]
+Usage: python3 scripts/actes.py CODE [CODE ...]
 """
 import csv, json, sys
 from pathlib import Path
@@ -39,7 +39,7 @@ def analyser(codes):
         "inconnus": [c for c in codes if c not in ref],
         "acte_classant": any(a["classant"] for a in actes),
         "decompte_ccam": len(groupes),
-        "groupes_meme_technique": [g for g in groupes.values()],
+        "groupes_meme_technique": [g for g in groupes.values() if len(g) > 1],
         "exclus_du_decompte": [a["code"] for a in actes if a["code"] in NON_DECOMPTABLES],
     }
 

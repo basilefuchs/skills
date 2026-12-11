@@ -1,11 +1,11 @@
 """Convertit la synthèse Markdown d'un avis DIM en .docx.
 
-Usage: python scripts/avis.py avis.md --projet <nom court> [--sortie sorties]
+Usage: python3 scripts/avis.py avis.md --projet <nom court> [--sortie sorties]
 
 Markdown reconnu : titres #, ## et ###, paragraphes, listes « - », tableaux
 « | a | b | », gras **texte**. Le reste est écrit tel quel.
 """
-import json, re, sys, unicodedata, zipfile
+import argparse, json, re, unicodedata, zipfile
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -49,12 +49,12 @@ STYLES = (f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:styles {W}
           + "</w:tblBorders></w:tblPr></w:style></w:styles>")
 
 
-def runs(texte):
-    """Texte avec **gras** → suite de <w:r>."""
+def runs(texte, tout_gras=False):
+    """Texte avec **gras** (par paires) → suite de <w:r>."""
     sortie = []
-    for i, morceau in enumerate(re.split(r"\*\*", texte)):
+    for i, morceau in enumerate(re.split(r"\*\*(.+?)\*\*", texte)):
         if morceau:
-            gras = "<w:rPr><w:b/></w:rPr>" if i % 2 else ""
+            gras = "<w:rPr><w:b/></w:rPr>" if i % 2 or tout_gras else ""
             sortie.append(f'<w:r>{gras}<w:t xml:space="preserve">{escape(morceau.replace("`", ""))}</w:t></w:r>')
     return "".join(sortie)
 
@@ -67,15 +67,30 @@ def paragraphe(texte, style_id=None, puce=False):
     return f"<w:p><w:pPr>{ppr}</w:pPr>{runs(texte)}</w:p>"
 
 
+LARGEUR = 9638  # largeur utile A4 en twips, marges de 2 cm
+
+
+def cellules(ligne):
+    ligne = ligne.strip().replace("\\|", "\0")
+    if ligne.startswith("|"):
+        ligne = ligne[1:]
+    if ligne.endswith("|"):
+        ligne = ligne[:-1]
+    return [c.strip().replace("\0", "|") for c in ligne.split("|")]
+
+
 def tableau(lignes):
-    cellules = [[c.strip() for c in l.strip().strip("|").split("|")] for l in lignes]
-    cellules = [c for c in cellules if not all(re.fullmatch(r":?-+:?", x) for x in c)]
-    xml = ['<w:tbl><w:tblPr><w:tblStyle w:val="Grille"/><w:tblW w:w="5000" w:type="pct"/></w:tblPr>']
-    for n, ligne in enumerate(cellules):
+    rangs = [cellules(l) for l in lignes]
+    rangs = [r for r in rangs if not all(re.fullmatch(r":?-+:?", x) for x in r)]
+    n = len(rangs[0])
+    w = LARGEUR // n
+    xml = ['<w:tbl><w:tblPr><w:tblStyle w:val="Grille"/><w:tblW w:w="5000" w:type="pct"/></w:tblPr>',
+           "<w:tblGrid>" + f'<w:gridCol w:w="{w}"/>' * n + "</w:tblGrid>"]
+    for i, rang in enumerate(rangs):
+        rang = (rang + [""] * n)[:n]
         xml.append("<w:tr>")
-        for c in ligne:
-            texte = f"**{c}**" if n == 0 else c
-            xml.append(f"<w:tc><w:p>{runs(texte)}</w:p></w:tc>")
+        for c in rang:
+            xml.append(f'<w:tc><w:tcPr><w:tcW w:w="{w}" w:type="dxa"/></w:tcPr><w:p>{runs(c, i == 0)}</w:p></w:tc>')
         xml.append("</w:tr>")
     xml.append("</w:tbl><w:p/>")
     return "".join(xml)
@@ -98,7 +113,9 @@ def corps(markdown):
         elif ligne.strip():
             blocs.append(paragraphe(ligne.strip()))
     return (f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document {W}><w:body>'
-            + "".join(blocs) + "<w:sectPr/></w:body></w:document>")
+            + "".join(blocs) + '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/>'
+            '<w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="709" w:footer="709" w:gutter="0"/>'
+            "</w:sectPr></w:body></w:document>")
 
 
 def slug(s):
@@ -118,14 +135,18 @@ def ecrire(markdown, projet, sortie):
     return chemin
 
 
-def main(args):
-    if not args or "--projet" not in args:
-        sys.exit(__doc__)
-    projet = args[args.index("--projet") + 1]
-    sortie = args[args.index("--sortie") + 1] if "--sortie" in args else "sorties"
-    chemin = ecrire(Path(args[0]).read_text(encoding="utf8"), projet, sortie)
+def main():
+    parser = argparse.ArgumentParser(description="Convertit la synthèse Markdown d'un avis DIM en .docx.")
+    parser.add_argument("markdown")
+    parser.add_argument("--projet", required=True)
+    parser.add_argument("--sortie", default="sorties")
+    args = parser.parse_args()
+    source = Path(args.markdown)
+    if not source.is_file():
+        parser.error(f"fichier introuvable : {source}")
+    chemin = ecrire(source.read_text(encoding="utf8"), args.projet, args.sortie)
     print(json.dumps({"fichier": str(chemin)}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    main()

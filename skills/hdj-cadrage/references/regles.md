@@ -10,7 +10,7 @@ Les critères s'apprécient **pour chaque journée** de prise en charge, que la 
 
 Appliquer dans l'ordre, s'arrêter au premier niveau atteint.
 
-1. **Sans condition spécifique → GHS** : hospitalisation écourtée (décès, transfert, fugue, sortie contre avis médical, avec moyens déjà mobilisés) ; séance CMD 28 ou prise en charge assimilable (acte ou diagnostic de la CMD 28 codé en DAS) ; soins palliatifs 23Z02T respectant l'arbre décisionnel de l'Assurance Maladie `[A4 1]`.
+1. **Sans condition spécifique → GHS** : hospitalisation écourtée (décès, transfert, fugue, sortie contre avis médical, avec moyens déjà mobilisés) ; séance CMD 28 ou prise en charge assimilable (acte ou diagnostic de la CMD 28 dont le groupage renvoie vers une autre CMD, notamment diagnostic codé en DA et non en DP) ; soins palliatifs 23Z02T respectant l'arbre décisionnel de l'Assurance Maladie `[A4 1]`.
 2. **Condition commune** à tout ce qui suit : admission dans une structure d'hospitalisation de jour individualisée (art. D. 6124-301-1 CSP), utilisant ses locaux, matériel et personnel. Seule dérogation : les prises en charge de médecine (point 5), qui peuvent se faire dans une autre unité pour raison d'organisation `[A4 2.a]`.
 3. **Acte classant** (`classant` = vrai dans `actes.py`) → **GHS plein**, quel que soit le groupage `[A4 2.b.i]`. Code de critère : `AC`.
 4. **Anesthésie générale ou loco-régionale** → **GHS plein** si : acte non classant acceptant l'activité 4 (`activite_4` = vrai), réalisée ou non ; ou acte non classant + anesthésie complémentaire codée ; ou séjour sans acte CCAM avec AG/ALR `[A4 2.b.ii]`. Code de critère : `AC`.
@@ -22,7 +22,7 @@ Appliquer dans l'ordre, s'arrêter au premier niveau atteint.
 
 Cas particuliers :
 - Acte associé à un forfait SE (`se` non vide) : pas de GHS en principe, sauf si réalisé sous AG/ALR, au cours d'une prise en charge comportant d'autres interventions, ou chez un patient dont le contexte justifie l'hospitalisation `[A4 2.b.i]`.
-- Addictologie : article 11 bis et annexe 9 de l'arrêté du 19 février 2015, programme de soins formalisé ; ni décompte, ni SP/CP recueillis au PMSI. Signaler au praticien que ce cas sort du décompte standard `[A4 3]`.
+- Addictologie : article 11 bis et annexe 9 de l'arrêté du 19 février 2015, programme de soins formalisé ; ni décompte, ni SP/CP recueillis au PMSI. Signaler que ce cas sort du décompte standard `[A4 3]`.
 - Douleur : voir la section dédiée `[A4 4]`.
 
 ## Décompte des interventions
